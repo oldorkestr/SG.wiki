@@ -25,4 +25,5 @@
 * Approvers: ex head of Students Government, **Orest Onyshchenko**
 
 # Project's schedule
-![GanttDiagram](https://user-images.githubusercontent.com/20127468/222971372-9a0eff5e-f83c-4759-a9a8-e3ae41d7b6b8.png)
+![GanttDiagram](https://user-images.githubusercontent.com/20127468/223054910-3d61d90b-9e52-411b-909b-2a8ab017b3fa.png)
+
