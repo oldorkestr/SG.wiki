@@ -18,7 +18,7 @@
 * -	Voting topic archive management
 
 **Resources**:
-* Two senior developers sized team, 5 hours per week for 2 months
+* Two senior developers - sized team, 5 hours per week for 2 months
 
 **Stakeholders and approvers**:
 * Project sponsors:  **Lesia Klakovich** and **Petro Kushchak**
