@@ -20,6 +20,10 @@
 **Resources**:
 * Two senior developers - sized team, 5 hours per week for 2 months
 
+**NFRs**:
+* More than one user should be available to vote at the moment
+* Only LNU authorized users can vote
+
 **Stakeholders and approvers**:
 * Project sponsors:  **Lesia Klakovich** and **Petro Kushchak**
 * Approvers: ex head of Students Government, **Orest Onyshchenko**
