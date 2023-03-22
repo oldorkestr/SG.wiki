@@ -12,6 +12,12 @@
 * Voting page with topic details
 * Admin – rights access mode for the listing page allowing user to add new topics and close existing
 
+**Goals**:
+* Provide user friendly interface for all students to vote for their candidate
+* Provide user friendly interface for creating new vote schedules
+* Shorten the time administration spends for the voice calculation and verification of user's eligibility to vote
+
+
 **Out of scope**:
 * -	User identity by phone number
 * -	Email notifications with voting results
