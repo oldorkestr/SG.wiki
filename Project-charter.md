@@ -28,7 +28,7 @@
 
 **NFRs**:
 * More than one user should be available to vote at the moment
-* Response time should more thane 800ms
+* Response time should not exceed 800ms
 * Only LNU authorized users can vote
 * Responsive design is welcomed but not required
 * LNU code convention is required
